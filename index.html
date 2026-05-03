@@ -1,0 +1,519 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#7a1d2b" />
+<title>Hotel Mahavir By Nana — Pure Veg Family Restaurant • Since 1995</title>
+<meta name="description" content="Hotel Mahavir By Nana — Pure Veg Family Restaurant. Browse our full menu: starters, paneer, main course, dal, rice, roti and more." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%237a1d2b'/%3E%3Ctext x='32' y='44' font-size='34' text-anchor='middle' fill='%23f5b942' font-family='Georgia,serif' font-weight='bold'%3EM%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Tiro+Devanagari+Marathi&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --maroon:#7a1d2b;
+    --maroon-deep:#5d1320;
+    --gold:#f5b942;
+    --gold-deep:#d68a1f;
+    --cream:#fdf6ec;
+    --paper:#f3ece1;
+    --ink:#1c1c1c;
+    --muted:#6b6258;
+    --line:rgba(122,29,43,.18);
+    --shadow:0 10px 30px rgba(60,20,25,.12);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:140px}
+  body{
+    margin:0;
+    font-family:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1200px 600px at 10% -10%, rgba(245,185,66,.18), transparent 60%),
+      radial-gradient(900px 500px at 110% 10%, rgba(122,29,43,.10), transparent 60%),
+      linear-gradient(180deg, var(--cream), #f7eedd);
+    min-height:100vh;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit}
+
+  /* ---------- HEADER / HERO ---------- */
+  .hero{
+    position:relative;
+    padding:34px 18px 26px;
+    text-align:center;
+    color:#fff;
+    background:
+      radial-gradient(800px 300px at 50% 0%, rgba(245,185,66,.55), transparent 65%),
+      linear-gradient(180deg, var(--maroon) 0%, var(--maroon-deep) 100%);
+    overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;inset:auto 0 -1px 0;height:36px;
+    background:
+      radial-gradient(20px 12px at 20px 0, var(--cream) 98%, transparent 100%) repeat-x;
+    background-size:40px 24px;
+    opacity:.0;
+  }
+  .blessing{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-size:14px;letter-spacing:.02em;opacity:.92;line-height:1.6;
+  }
+  .veg-badge{
+    display:inline-flex;align-items:center;gap:6px;
+    background:#fff;color:#1f7a1f;border:2px solid #1f7a1f;
+    padding:3px 10px;border-radius:6px;font-weight:700;font-size:12px;
+    box-shadow:0 2px 6px rgba(0,0,0,.15);
+  }
+  .veg-badge .dot{width:10px;height:10px;background:#1f7a1f;border-radius:50%}
+  .brand{
+    margin:14px auto 6px;max-width:720px;
+    background:linear-gradient(180deg,#8a2334 0%, var(--maroon-deep) 65%);
+    border:3px solid var(--gold);
+    border-radius:18px;
+    padding:18px 22px 22px;
+    position:relative;
+    box-shadow:0 14px 40px rgba(0,0,0,.35), inset 0 0 0 2px rgba(255,255,255,.06);
+  }
+  .brand .since{
+    position:absolute;top:14px;right:16px;
+    font-family:'Cinzel',serif;font-size:12px;color:var(--gold);letter-spacing:.1em;
+  }
+  .brand-en{
+    font-family:'Cinzel',serif;
+    letter-spacing:.18em;font-size:14px;color:var(--gold);margin-bottom:4px;
+  }
+  .brand-mr{
+    font-family:'Tiro Devanagari Marathi',serif;
+    font-size:clamp(44px, 9vw, 78px);
+    line-height:1;color:#fff;
+    text-shadow:0 4px 0 rgba(0,0,0,.25);
+  }
+  .tagline{
+    margin-top:10px;display:inline-flex;gap:14px;flex-wrap:wrap;justify-content:center;
+    background:linear-gradient(180deg,#f6c150,#e89c2a);color:#3a1a05;
+    border-radius:10px;padding:6px 14px;font-weight:700;font-size:13px;letter-spacing:.04em;
+    box-shadow:0 4px 0 rgba(0,0,0,.15);
+  }
+  .by{
+    margin-top:10px;display:inline-block;
+    background:#f6c150;color:#3a1a05;font-family:'Cinzel',serif;
+    padding:4px 18px;border-radius:8px;font-weight:700;letter-spacing:.18em;font-size:18px;
+  }
+  .phones{
+    margin-top:14px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;
+  }
+  .phone{
+    display:inline-flex;align-items:center;gap:8px;
+    background:rgba(255,255,255,.08);border:1px solid rgba(245,185,66,.5);
+    color:#fff;text-decoration:none;font-weight:600;
+    padding:8px 14px;border-radius:999px;font-size:14px;backdrop-filter:blur(6px);
+    transition:transform .15s ease, background .2s ease;
+  }
+  .phone:hover{background:rgba(255,255,255,.15);transform:translateY(-1px)}
+  .phone svg{width:16px;height:16px}
+
+  /* ---------- STICKY NAV ---------- */
+  .sticky{
+    position:sticky;top:0;z-index:30;
+    background:rgba(253,246,236,.92);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 4px 20px rgba(60,20,25,.06);
+  }
+  .nav-wrap{
+    max-width:1100px;margin:0 auto;padding:10px 14px;
+    display:flex;align-items:center;gap:10px;
+  }
+  .search{
+    flex:1;display:flex;align-items:center;gap:8px;
+    background:#fff;border:1.5px solid var(--line);
+    border-radius:999px;padding:8px 14px;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.6);
+  }
+  .search:focus-within{border-color:var(--gold-deep);box-shadow:0 0 0 4px rgba(245,185,66,.18)}
+  .search input{
+    flex:1;border:0;outline:0;background:transparent;
+    font:500 15px Inter,sans-serif;color:var(--ink);min-width:0;
+  }
+  .search svg{width:16px;height:16px;color:var(--maroon)}
+  .clear-btn{
+    border:0;background:transparent;color:var(--muted);cursor:pointer;font-size:18px;line-height:1;padding:0 4px;
+  }
+  .chips{
+    display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+    padding:0 14px 10px;max-width:1100px;margin:0 auto;
+  }
+  .chips::-webkit-scrollbar{display:none}
+  .chip{
+    flex:0 0 auto;
+    border:1.5px solid var(--line);
+    background:#fff;color:var(--maroon);
+    padding:7px 14px;border-radius:999px;font-weight:600;font-size:13px;
+    cursor:pointer;text-decoration:none;white-space:nowrap;transition:all .18s ease;
+  }
+  .chip:hover{border-color:var(--gold-deep);background:#fff8e6}
+  .chip.active{background:var(--maroon);color:#fff;border-color:var(--maroon)}
+
+  /* ---------- MAIN ---------- */
+  main{max-width:1100px;margin:0 auto;padding:18px 14px 60px}
+  .section{margin:30px 0 10px;scroll-margin-top:160px}
+  .section-head{
+    display:flex;align-items:center;justify-content:center;margin-bottom:18px;
+  }
+  .section-title{
+    position:relative;
+    background:linear-gradient(180deg,#8a2334,#5d1320);
+    color:#fff;font-family:'Cinzel',serif;letter-spacing:.18em;font-weight:700;
+    padding:10px 26px;border-radius:8px;font-size:15px;text-transform:uppercase;
+    box-shadow:0 6px 18px rgba(122,29,43,.25);
+    border:1.5px solid var(--gold);
+  }
+  .section-title::before,.section-title::after{
+    content:"";position:absolute;top:50%;width:34px;height:2px;
+    background:linear-gradient(90deg,transparent,var(--gold-deep));
+  }
+  .section-title::before{right:100%;margin-right:10px;background:linear-gradient(90deg,var(--gold-deep),transparent)}
+  .section-title::after{left:100%;margin-left:10px}
+
+  .grid{
+    display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px;
+  }
+  .item{
+    position:relative;
+    background:linear-gradient(180deg,#fff, #fbf3e3);
+    border:1px solid var(--line);
+    border-radius:14px;padding:14px 16px;
+    box-shadow:var(--shadow);
+    transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    overflow:hidden;
+  }
+  .item:hover{transform:translateY(-2px);border-color:var(--gold-deep);box-shadow:0 14px 34px rgba(60,20,25,.16)}
+  .item::before{
+    content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+    background:linear-gradient(180deg,var(--gold),var(--gold-deep));
+    border-top-left-radius:14px;border-bottom-left-radius:14px;
+  }
+  .item-row{display:flex;align-items:flex-start;gap:10px}
+  .veg-mark{
+    flex:0 0 auto;width:14px;height:14px;border:1.5px solid #1f7a1f;border-radius:3px;
+    display:inline-flex;align-items:center;justify-content:center;margin-top:5px;background:#fff;
+  }
+  .veg-mark::after{content:"";width:7px;height:7px;background:#1f7a1f;border-radius:50%}
+  .name{
+    flex:1;font-weight:700;font-size:15.5px;letter-spacing:.02em;color:var(--ink);
+    text-transform:uppercase;line-height:1.25;
+  }
+  .name .tag{
+    display:inline-block;margin-left:6px;padding:1px 7px;border-radius:999px;
+    background:#fff3d4;color:#a36a00;font-size:10px;font-weight:700;letter-spacing:.06em;
+    border:1px solid #f1c97c;text-transform:uppercase;vertical-align:middle;
+  }
+  .price{
+    flex:0 0 auto;font-family:'Cinzel',serif;font-weight:700;font-size:15px;color:var(--maroon-deep);
+    background:#fff;border:1px dashed var(--gold-deep);padding:4px 10px;border-radius:8px;
+    white-space:nowrap;
+  }
+  .desc{margin:6px 0 0 24px;color:var(--muted);font-size:12.5px;font-style:italic}
+
+  /* ---------- INFO STRIPS ---------- */
+  .strip{
+    margin:18px auto;max-width:760px;
+    background:linear-gradient(180deg,#8a2334,#5d1320);
+    color:#fff;border:1.5px solid var(--gold);
+    border-radius:10px;padding:10px 18px;text-align:center;
+    font-family:'Tiro Devanagari Marathi',serif;font-size:15px;letter-spacing:.01em;
+    box-shadow:var(--shadow);
+  }
+  .ornament{
+    text-align:center;color:var(--maroon);opacity:.55;letter-spacing:.4em;margin:8px 0 4px;
+  }
+
+  /* ---------- QR / CTA ---------- */
+  .qr-card{
+    margin:36px auto 12px;max-width:520px;
+    background:linear-gradient(180deg,#fff,#fbf3e3);
+    border:1px solid var(--line);border-radius:18px;
+    padding:22px;text-align:center;box-shadow:var(--shadow);
+  }
+  .qr-card h3{margin:0 0 8px;font-family:'Cinzel',serif;color:var(--maroon-deep);letter-spacing:.1em}
+  .qr-card p{margin:0 0 14px;color:var(--muted);font-size:13.5px}
+  .qr-card img{width:220px;height:220px;border-radius:12px;background:#fff;padding:8px;border:2px solid var(--gold)}
+  .cta{
+    display:inline-flex;align-items:center;gap:8px;margin-top:14px;
+    background:var(--maroon);color:#fff;border:0;border-radius:999px;
+    padding:10px 18px;font-weight:700;text-decoration:none;cursor:pointer;
+    box-shadow:0 6px 18px rgba(122,29,43,.3);
+  }
+  .cta:hover{background:var(--maroon-deep)}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    margin-top:30px;padding:26px 16px;text-align:center;color:#fff;
+    background:linear-gradient(180deg,var(--maroon-deep),#3c0c16);
+  }
+  footer .row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:10px}
+  footer a{color:var(--gold);text-decoration:none;font-weight:600}
+  footer small{opacity:.75;font-size:12px}
+
+  /* ---------- BACK TO TOP ---------- */
+  .top-btn{
+    position:fixed;right:18px;bottom:18px;z-index:40;
+    width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+    background:linear-gradient(180deg,var(--gold),var(--gold-deep));
+    color:#3a1a05;font-weight:900;font-size:20px;
+    box-shadow:0 8px 22px rgba(0,0,0,.25);
+    opacity:0;transform:translateY(10px);transition:all .25s ease;
+  }
+  .top-btn.show{opacity:1;transform:translateY(0)}
+
+  /* ---------- EMPTY STATE ---------- */
+  .empty{
+    display:none;text-align:center;color:var(--muted);
+    background:#fff;border:1px dashed var(--line);border-radius:14px;
+    padding:34px 16px;margin:30px 0;
+  }
+  .empty.show{display:block}
+
+  @media (max-width:540px){
+    .brand{padding:14px 16px 18px}
+    .name{font-size:14.5px}
+    .price{font-size:14px;padding:3px 9px}
+    .grid{grid-template-columns:1fr}
+    .section-title{font-size:13px;padding:9px 18px;letter-spacing:.14em}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="blessing">|| श्री चंडिका माता कृपा ||<br/>|| श्री दंडपाणेश्वर कृपा ||</div>
+  <div style="margin-top:10px"><span class="veg-badge"><span class="dot"></span>PURE VEG</span></div>
+
+  <div class="brand">
+    <span class="since">Since 1995</span>
+    <div class="brand-en">HOTEL</div>
+    <div class="brand-mr">महावीर</div>
+    <div class="tagline"><span>◆ Pure Veg</span><span>◆ Family Restaurant</span></div>
+    <div><span class="by">By NANA</span></div>
+    <div class="phones">
+      <a class="phone" href="tel:+919168913315" aria-label="Call 9168913315">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.29a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+        9168913315
+      </a>
+      <a class="phone" href="tel:+919067641041" aria-label="Call 9067641041">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.29a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+        9067641041
+      </a>
+    </div>
+  </div>
+</header>
+
+<nav class="sticky" aria-label="Menu navigation">
+  <div class="nav-wrap">
+    <label class="search" for="q">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search dishes…  e.g. paneer, dal, biryani" autocomplete="off" />
+      <button class="clear-btn" id="clear" aria-label="Clear" hidden>×</button>
+    </label>
+  </div>
+  <div class="chips" id="chips" role="tablist"></div>
+</nav>
+
+<main id="menu"></main>
+
+<section aria-label="QR code" class="qr-card" id="qr-section">
+  <h3>SCAN &amp; SHARE</h3>
+  <p>Scan this QR with any phone camera to open this menu instantly.</p>
+  <img src="assets/qr.svg" alt="Hotel Mahavir menu QR code" width="220" height="220" />
+  <div><a class="cta" href="#top" id="cta-top">↑ Back to Top</a></div>
+</section>
+
+<footer>
+  <div class="row">
+    <a href="tel:+919168913315">📞 9168913315</a>
+    <a href="tel:+919067641041">📞 9067641041</a>
+  </div>
+  <small>© <span id="yr"></span> Hotel Mahavir By Nana • Pure Veg Family Restaurant • Since 1995</small>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="Back to top">↑</button>
+
+<script>
+  // ---------- MENU DATA ----------
+  const MENU = [
+    { id:'starters', title:'Indian Starters', note:'',
+      items:[
+        ['Hara Bara Kabab', 160], ['Paneer Pakoda', 190], ['Finger Chips', 140],
+        ['Chana Garlic', 150], ['Veg Tikki Fry', 160], ['Jaipuri Papad', 150],
+        ['Papad Churi', 150], ['Masala Papad', 30], ['F. Papad', 30], ['R. Papad', 25],
+      ],
+      info:'ऑर्डर दिल्या नंतर १५ ते २० मिनिटे लागतील.'
+    },
+    { id:'paneer-main', title:'Paneer Main Course', note:'',
+      items:[
+        ['Paneer Masala', 200], ['Paneer Butter Masala', 210], ['Paneer Mutter Masala', 200],
+        ['Palak Paneer Masala', 200], ['Kaju Paneer Masala', 200, 'Special'],
+        ['Mashroom Paneer Masala', 200], ['Kaju Mashroom Masala', 200],
+        ['Kaju Masala', 200], ['Paneer Bhurji Masala', 240], ['Kaju Paneer Bhurji', 250],
+      ],
+    },
+    { id:'paneer-special', title:'Paneer Special', note:'',
+      items:[
+        ['Paneer Angara', 250], ['Shahi Paneer', 250],
+        ['Paneer Kadhai', 250], ['Paneer Lajij', 250],
+      ],
+      info:'जैन डीश ऑर्डर प्रमाणे बनवून मिळेल.'
+    },
+    { id:'veg-main', title:'Fresh Vegetables Main Course', note:'',
+      items:[
+        ['Mix Veg', 170], ['Veg Kolhapuri', 190], ['Veg Angara', 250],
+        ['Veg Jaipuri', 240], ['Veg Maratha', 200, 'Black Gravy'],
+        ['Veg Kadhai', 240], ['Veg Diwani Handi', 240],
+        ['Veg Hydrabadi', 240], ['Veg Makkhanwala', 250],
+      ],
+    },
+    { id:'khandesh', title:'Khandesh Tadaka', note:'',
+      items:[
+        ['Shev Bhaji', 140, 'Special'], ['Milk Shev Bhaji', 150],
+        ['Shev Tomato', 140], ['Shev Tadaka', 150, 'Special'],
+        ['Shev Palak', 160, 'Green Shev'], ['Papad Bhaji', 150, 'Special'],
+        ['Chana Masala', 150], ['Chauli Masala', 150],
+        ['Matki Masala', 150], ['Mung Masala', 150],
+        ['Bhendi Masala', 150], ['Bhendi Fry', 160],
+        ['Bengan Masala', 150], ['Aalu Muter Masala', 150],
+        ['Aalu Kobi Masala', 150], ['Kobi Mutter Masala', 150],
+        ['Mutter Masala', 150],
+      ],
+    },
+    { id:'dal', title:'Dal', note:'',
+      items:[
+        ['Dal Tadaka', 150, 'Special'], ['Dal Fry', 140],
+        ['Jeera Dal Fry', 140], ['Dal Palak', 150], ['Butter Dal Fry', 150],
+      ],
+    },
+    { id:'rice', title:'Rice', note:'',
+      items:[
+        ['Jeera Rice', '60 / 100'], ['Steam Rice', '60 / 100'],
+        ['Masala Dal Khichadi', 150, 'Special'], ['Dal Khichdi Tadaka', 160],
+        ['Butter Dal Khicdi', 160], ['Veg Pulav', 150, 'Special'],
+        ['Veg Biryani', 170], ['Green Rice Pulav', 140], ['Masala Rice', 140],
+      ],
+    },
+    { id:'roti', title:'Chapati / Roti', note:'',
+      items:[
+        ['Chapati', 10], ['Butter Chapati', 15], ['Bhakar', 30], ['Fulke', 20],
+      ],
+    },
+    { id:'beverages', title:'Beverages', note:'',
+      items:[
+        ['Masala Chhas', 20], ['Thums Up', '20 / 50'],
+        ['Sprite', '20 / 50'], ['Maza (750ml)', 50],
+      ],
+    },
+  ];
+
+  // ---------- RENDER ----------
+  const main = document.getElementById('menu');
+  const chips = document.getElementById('chips');
+
+  MENU.forEach((sec, i) => {
+    // chip
+    const a = document.createElement('a');
+    a.className = 'chip' + (i===0?' active':'');
+    a.href = '#' + sec.id;
+    a.dataset.target = sec.id;
+    a.textContent = sec.title;
+    chips.appendChild(a);
+
+    // section
+    const section = document.createElement('section');
+    section.className = 'section';
+    section.id = sec.id;
+    section.innerHTML = `
+      <div class="section-head"><h2 class="section-title">${sec.title}</h2></div>
+      <div class="grid"></div>
+      ${sec.info ? `<div class="strip">${sec.info}</div><div class="ornament">❦ ❧ ❦</div>` : ''}
+    `;
+    const grid = section.querySelector('.grid');
+    sec.items.forEach(([name, price, tag]) => {
+      const card = document.createElement('article');
+      card.className = 'item';
+      card.dataset.name = name.toLowerCase();
+      card.innerHTML = `
+        <div class="item-row">
+          <span class="veg-mark" aria-hidden="true"></span>
+          <div class="name">${name}${tag?` <span class="tag">${tag}</span>`:''}</div>
+          <div class="price">₹ ${price}</div>
+        </div>
+      `;
+      grid.appendChild(card);
+    });
+    main.appendChild(section);
+  });
+
+  // empty state
+  const empty = document.createElement('div');
+  empty.className = 'empty';
+  empty.id = 'empty';
+  empty.innerHTML = '🍽️ <br/><strong>No dishes match your search.</strong><br/><small>Try a different word — like "paneer", "rice" or "dal".</small>';
+  main.appendChild(empty);
+
+  // ---------- SEARCH ----------
+  const q = document.getElementById('q');
+  const clearBtn = document.getElementById('clear');
+  const allItems = () => document.querySelectorAll('.item');
+  const allSections = () => document.querySelectorAll('.section');
+
+  function applyFilter(){
+    const term = q.value.trim().toLowerCase();
+    clearBtn.hidden = !term;
+    let any = false;
+    allSections().forEach(sec=>{
+      let visibleInSec = 0;
+      sec.querySelectorAll('.item').forEach(it=>{
+        const match = !term || it.dataset.name.includes(term);
+        it.style.display = match ? '' : 'none';
+        if(match) visibleInSec++;
+      });
+      sec.style.display = visibleInSec ? '' : 'none';
+      if(visibleInSec) any = true;
+    });
+    document.getElementById('empty').classList.toggle('show', !any);
+  }
+  q.addEventListener('input', applyFilter);
+  clearBtn.addEventListener('click', ()=>{ q.value=''; applyFilter(); q.focus(); });
+
+  // ---------- ACTIVE CHIP ON SCROLL ----------
+  const chipEls = () => document.querySelectorAll('.chip');
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{
+      if(e.isIntersecting){
+        chipEls().forEach(c=>c.classList.toggle('active', c.dataset.target===e.target.id));
+        const active = document.querySelector('.chip.active');
+        if(active) active.scrollIntoView({inline:'center', block:'nearest', behavior:'smooth'});
+      }
+    });
+  }, { rootMargin:'-40% 0px -55% 0px', threshold:0 });
+  allSections().forEach(s=>io.observe(s));
+
+  // ---------- BACK TO TOP ----------
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', ()=>{
+    topBtn.classList.toggle('show', window.scrollY > 600);
+  }, { passive:true });
+  topBtn.addEventListener('click', ()=>window.scrollTo({top:0, behavior:'smooth'}));
+  document.getElementById('cta-top').addEventListener('click', e=>{
+    e.preventDefault(); window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
